@@ -49,22 +49,22 @@
       "tags": ["RAG", "FastAPI", "AI"]
     },
     {
-      "name": "Arivu",
-      "url": "https://github.com/HARISH4415/Arivu",
-      "description": "Flutter-based rural education platform using Supabase and Hive.",
+      "name": "fit-check",
+      "url": "https://github.com/HARISH4415/fit-check",
+      "description": "Smart fitness and outfit check application built for daily tracking.",
       "language": "Dart",
-      "tags": ["Flutter", "Supabase", "Hive"]
+      "tags": ["Flutter", "AI", "Mobile"]
     },
     {
       "name": "CareEquity",
-      "url": "https://github.com/HARISH4415/CareEquity",
+      "url": "https://github.com/ArjunJr05/CareEquity",
       "description": "Healthcare accessibility platform using Vue.js, PostgreSQL and MapLibre.",
       "language": "Vue",
       "tags": ["Vue.js", "PostgreSQL", "MapLibre"]
     },
     {
       "name": "Park_IT",
-      "url": "https://github.com/HARISH4415/Park_IT",
+      "url": "https://github.com/HARISH4415/Park_It",
       "description": "Smart parking application with real-time availability, booking and Supabase integration.",
       "language": "Dart",
       "tags": ["Flutter", "Supabase", "Booking"]

@@ -679,7 +679,7 @@ async function renderHeader(config, palette, mode, portraitGrid) {
   }
 
   const gX = 434;
-  const gY = 86;
+  const gY = 56;
   const gCell = 14;
   const gStep = 18;
   const sweepHighlight = mode === 'dark' ? '#FFFFFF' : '#FF8A8E';
@@ -718,16 +718,15 @@ async function renderHeader(config, palette, mode, portraitGrid) {
     }
   }
 
-  const topTag = `@${config.username} // README.md`;
   const roleLines = wrapText(config.role, 58).slice(0, 2);
   const roleSvg = roleLines
     .map(
       (line, idx) =>
-        `<text class="anim-fade" x="${gX}" y="${288 + idx * 29}" font-size="20" font-weight="700" fill="${palette.text}" style="animation-delay:${(1.6 + idx * 0.15).toFixed(2)}s">${escXml(line)}</text>`,
+        `<text class="anim-fade" x="${gX}" y="${264 + idx * 29}" font-size="20" font-weight="700" fill="${palette.text}" style="animation-delay:${(1.6 + idx * 0.15).toFixed(2)}s">${escXml(line)}</text>`,
     )
     .join('\n  ');
 
-  const locY = roleLines.length > 1 ? 362 : 336;
+  const locY = roleLines.length > 1 ? 342 : 316;
   const locText = config.location;
   const handleText = `github.com/${config.username}`;
 
@@ -772,10 +771,6 @@ async function renderHeader(config, palette, mode, portraitGrid) {
   <g>
     ${portraitRects}
   </g>
-  <g class="anim-fade" style="animation-delay:0.1s">
-    <rect x="${gX}" y="44" width="12" height="12" rx="3" fill="${palette.squares[3]}"/>
-    <text x="${gX + 20}" y="54" font-size="13" font-weight="700" fill="${palette.secondaryText}">${escXml(topTag)}</text>
-  </g>
   <g>
     ${nameGridSvg.join('\n    ')}
   </g>
@@ -787,7 +782,7 @@ async function renderHeader(config, palette, mode, portraitGrid) {
   </g>
   `;
 
-  const textChars = topTag + roleLines.join('') + locText + handleText + ' ·';
+  const textChars = roleLines.join('') + locText + handleText + ' ·';
   return buildSvgDocument({
     width: W,
     height: H,
@@ -1579,8 +1574,6 @@ function buildReadme(config) {
     .join(' ');
   lines.push(linksHtml);
   lines.push('');
-  lines.push(pictureBlock('footer', 'git push origin main — Everything up-to-date', '100%'));
-  lines.push('');
   lines.push('</div>');
   lines.push('');
   return lines.join('\n');
@@ -1630,8 +1623,14 @@ async function main() {
       const slug = slugify(l.name);
       outputs.push([`link-${slug}-${mode}.svg`, await renderLinkCard(l, i, palette)]);
     }
+  }
 
-    outputs.push([`footer-${mode}.svg`, await renderFooter(palette)]);
+  const nextNames = new Set(outputs.map(([fileName]) => fileName));
+  const existing = await fs.readdir(CARDS_DIR);
+  for (const name of existing) {
+    if (name.endsWith('.svg') && !nextNames.has(name)) {
+      await fs.unlink(path.join(CARDS_DIR, name));
+    }
   }
 
   for (const [fileName, content] of outputs) {

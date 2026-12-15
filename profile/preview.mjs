@@ -50,7 +50,6 @@ function buildHtml(config) {
               return `<a href="${l.url}" target="_blank" rel="noreferrer" style="width:23%"><img src="/profile/cards/link-${slug}${suffix}" alt="${l.name}" style="width:100%"></a>`;
             }).join('')}
           </p>
-          <p><img src="/profile/cards/footer${suffix}" alt="Footer card" style="width:100%"></p>
         </div>
       </section>
     `;
