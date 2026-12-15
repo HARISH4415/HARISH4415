@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="340" viewBox="0 0 630 340" role="img" aria-label="GitHub stats log-scale block towers">
+  <style>
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,d09GMgABAAAAAAikABAAAAAAEKgAAAhGAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGi4bHhxaBmA/U1RBVF4AgRwRCAqTWJALC0YAATYCJAOBCAQgBYQ+ByAMBxt5DVGUMNJMsi8PeBlyWfEzhAerUDiybgiFh4ZCbclTjooA1qcZCGHYn88RV49ZEMV+v71777uhHomiCZJY1dQZEkmzWDUNSSM0MR8eT/uXOzdHDJ1UIsmL6rVLuRQcuoOg3vYFEJC33wqyQOJJl8ZdF2A8oGkXaCUSSRTL+r/Qv7H+u1z+6AHJDQlCLoeSW/JOYWxrixCC/gf4hp0JBwv/t9bq/vN6kaYemknKGv/uns0Og/jcYqIJEq9Tuqh0PFqCSqM0ruWsWKlKnCEbxNsTf193BLgtLqsshJvw8hEBPSDCzC8iqj/EDZxSboNsrN0DOjAB//8AwKMUqdXZwtI5eijoAmTnbEIEXzPjDXpKGZYcDDoYlgjzDnbVSsNt7GPGDmQgC/TZVgNAA95bMpCFKgAUDof44sD6FQC2yDCm+fnLYHMNKckAed8CmvQAZBQsBbuegrDWIEers6FxNAL8d+YeiA+Rp492DEKDPwj2Ab+mDIR+4dQkuUZ+SJjhmMrd3EbfY6bppjWvDAoqGhQLF6+4OmlDDDemAhmkkBkyAQcp98GGGXmp/0sXzm1Zt2jBrGkTx6QfN5ZAkKqKD2mzoE4oMhlDD3MCEN8CVFO3ENBxtaqVk/HSiQT0K4F0jpDDkZHjdnscPkex/bB7ZKN9uwwQCJZjjy79uvSp6tkDHSjs1KfTwKxO6AcNC3wCTxD17WzuszojRNvq9xrUTIZF7r2ucAyF3i1IaxbQ8MB1YXMzEq2lRQ0Z4bBTzwCvryGi6dNGDUYT4GujRa5QMugyFdoEpuDd4rWUHtwuqfLUCng+LomsfNSppZ+l8s3TEZ/MS5HmKb22bPbF6dVIUTKpcma8C7dZqC7k5S43S6CdBXxqFvcj1JeuqT9XXhghLJMO530Imhv9xRJIZHLZBnNihJdez3LRTCY4IWuSmRCNkwuTotRWZb2CZt4AHWa8ItXgemmVpjPaUcHCw5N5mK9mIlC8LpRjnBZgcUFvRk4CL/AjORB7KDDKJLe+XuagG56gjmciu/o8Aa3PE2y8KGDCZf0FVTD12LNli0GgVxTFOmR6paVKyby0lQ/Ej9Iae79qCZLF/8H2iqqezqAc68toeav1fHdCJjyQ9LM6W7f7F00B1FQ60h7yIBrofciCpXzbK24Fud9/SRRewnOqjdg6hepKGh9cOa9TNGjhVXrwNXTRFTD9suzKmxMuvxkU33j3tAHsfF79wf8Bb1YWe/P/QPitZ6nhyVpZmcVe4uq63FMl8uoxeTAqoea4JuNmUmcwW/HJ1WN1pFGphEbdOCBGxqSKCLSSinB1GZKMyuRhyGMEqdeTELNhZLWaBInxhDwSlSkCJVDVq7nvDiu3D7/Fa77S8NftXF+5QJpbo1rDzZ1tDEJvfU0nFaooCVUxfgi9onLKCj1rNmKsSb9i5Bt/BOMKZRi32tOw53q8aZFyjGrefA3F6vQUo5kPxMz1YnVtZ15txSmcNaorRfByIsfaxzXIolf4ohIYG9UEAryKMOh1hFpWJYZPkrnmPs4hVoO6NiUF/9/3ua+4+wtAhfpBw+M9+B4GHWM06BnD/l0nmoaBv72TAbsj6fceVMvvaqSwlOQ7sKPc/uiQuGdiIN31O0OIUbFEDS6r3l8lrRB9ArS7pYZEdkSTQ9x0jQXr1QuZvJ1/i0/36IXXmIscGpzB1mIX3xotpIi1RH9QAcbkigi+zVKEKwWinxQm4j4lhLRR8UuK70CPdpWQRZBgMCNkYHZb8ORuzTzItclc4MA4iamohBF/e4Hrief7hMc4QBY7yR4torblIimF7SkvERWVKzQOYqd7V/6drIGf5O827yr4JCvrdP5uUBEZfRVhJURFhChrFRQQ94NOPYTESuLi1OvIClExCJ7K4VTOTLsTg6M78MqgS6qh3BlWjv9dS+SDxKlVQ4zoW4NhxYF07yyi1s7b/fWDw3l8f4jROi3BEBEwIA2X39XGh2BluVJXWPBFswV1da42s9awK1LsjFq28rX/lRXLPy3On7bXggY6u2xme8yXAI2mahtDbeI2beI3vcO9Q+GGtRwoFx0xPB7hIxhOqzUEjTUPGh81HPDcXeOdVandEyfN38mBUOi9bxbLI5VGktERZhPOI1ATS8kpMvYGPgKDE6yOUxccHBAiE++6DXgjTRsxyqRTkPdGYTb+9LFSbhZ/8zKaGjMipsBV4aQCbNxuXSI8nCi9VvrDSX43qMQ26rRpVp2T/uBsceqpTVYBs8sMfrW4jmW16Xod6yQcHpaljNi/OahAJURKvx6yYXthTHRaTJVJPlepvpCUiqhZsSpnoSlC1o5tTDmNLKasqGJ2R0XOYlMtrpHWBCtwHCH6vxrcFOBKo6JZlXS5isXhqbgyG1PTmjIzm9JSG2mV6AZgldm3LsgCxkIroKPhQIJcG53Nq2PwNuore7UbxgXgcH9idLbdwe7Tp1axd7Q+cmNSzSD4e4UyBExPl4SJB5K1JfweZBDWByAMaX0IzKAGHmBUXshhJIIQDMvkTSwYzMCCi9F36fBXpwjIsgK7OawpUqMU7tJfj5TWAazxwb1Eine8lNe2l6HMSi9TiXoviyR2T6si+UEE3KLMdCEh4pPpncS/OQyaDDNE3FAWo+9hB0tL8qvjDRpFblW34aSRAEmrNIziMOzeMEwVDuGcjDFwixvJhwhGSdBvCcmIyEhJzTOFPBLheAOi5wtF0gef2Jt+wLGUYYabYGSJUqpUcuZCHgHqZpAydxl5J00wTZpyaAwmjSIdqURLXSInw3tcR3xUG6TBrmMkiCSf+2ziAHMVl1tVprWD638vmcRE5yXRcgAAAA==) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .anim-sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqLoop 12s ease-out infinite both;
+    }
+    @keyframes sqLoop {
+      0% { opacity: 0; transform: scale(0.25); }
+      7% { opacity: 1; transform: scale(1.06); }
+      10% { opacity: 1; transform: scale(1); }
+      84% { opacity: 1; transform: scale(1); }
+      92% { opacity: 0; transform: scale(0.35); }
+      100% { opacity: 0; transform: scale(0.25); }
+    }
+    @keyframes fadeLoop {
+      0% { opacity: 0; transform: translateY(4px); }
+      10% { opacity: 1; transform: translateY(0); }
+      84% { opacity: 1; transform: translateY(0); }
+      92% { opacity: 0; transform: translateY(3px); }
+      100% { opacity: 0; transform: translateY(4px); }
+    }
+    .anim-fade {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: fadeLoop 12s ease-out infinite both;
+    }
+    
+    .drop-block {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: dropBlock 12s cubic-bezier(0.22, 1, 0.36, 1) infinite both;
+    }
+    @keyframes dropBlock {
+      0% { opacity: 0; transform: translateY(-28px) scale(0.9); }
+      7% { opacity: 1; transform: translateY(2px) scale(1); }
+      10% { opacity: 1; transform: translateY(0) scale(1); }
+      84% { opacity: 1; transform: translateY(0) scale(1); }
+      92% { opacity: 0; transform: translateY(8px) scale(0.85); }
+      100% { opacity: 0; transform: translateY(-28px) scale(0.9); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .anim-sq, .anim-fade {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .reduced-hide {
+        opacity: 0 !important;
+      }
+      .reduced-show {
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="628" height="338" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+  
+  <rect x="28" y="27" width="12" height="12" rx="3" fill="#E1141A"/>
+  <text x="48" y="38" font-size="14" font-weight="700" fill="#FBF3EC">GITHUB STATS</text>
+  <g transform="translate(506, 22)"><rect x="0" y="0" width="96" height="22" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><rect x="8" y="7" width="8" height="8" rx="2" fill="#E1141A"/><text x="22" y="15" font-size="10.5" font-weight="700" fill="#A98F8B">Sample data</text></g>
+  <line x1="28" y1="282" x2="602" y2="282" stroke="#2E1A1C" stroke-width="1.5"/>
+  <rect x="31" y="260" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="31" y="242" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="31" y="224" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="31" y="206" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="31" y="188" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="31" y="170" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="31" y="152" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="31" y="134" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="31" y="116" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="31" y="98" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect class="drop-block reduced-show" x="31" y="260" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.150s"/>
+  <rect class="drop-block reduced-show" x="31" y="242" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.215s"/>
+  <rect class="drop-block reduced-show" x="31" y="224" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.280s"/>
+  <rect class="drop-block reduced-show" x="31" y="206" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.345s"/>
+  <rect class="drop-block reduced-show" x="31" y="188" width="64" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.410s"/>
+  <rect class="drop-block reduced-show" x="31" y="170" width="64" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.475s"/>
+  <rect class="drop-block reduced-show" x="31" y="152" width="64" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.540s"/>
+  <rect class="drop-block reduced-show" x="31" y="134" width="64" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.605s"/>
+  <rect class="drop-block reduced-show" x="31" y="116" width="64" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.670s"/>
+  <rect class="drop-block reduced-show" x="31" y="98" width="64" height="14" rx="3.5" fill="#FF5A5E" style="animation-delay:0.735s"/>
+  <text class="anim-fade" x="63" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.900s">412</text>
+  <text x="63" y="300" text-anchor="middle" font-size="12.5" font-weight="700" fill="#A98F8B">Commits</text>
+  <rect x="141" y="260" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="141" y="242" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="141" y="224" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="141" y="206" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="141" y="188" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="141" y="170" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="141" y="152" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="141" y="134" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="141" y="116" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="141" y="98" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect class="drop-block reduced-show" x="141" y="260" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.310s"/>
+  <rect class="drop-block reduced-show" x="141" y="242" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.375s"/>
+  <rect class="drop-block reduced-show" x="141" y="224" width="64" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.440s"/>
+  <rect class="drop-block reduced-show" x="141" y="206" width="64" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.505s"/>
+  <rect class="drop-block reduced-show" x="141" y="188" width="64" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.570s"/>
+  <rect class="drop-block reduced-show" x="141" y="170" width="64" height="14" rx="3.5" fill="#FF5A5E" style="animation-delay:0.635s"/>
+  <text class="anim-fade" x="173" y="160" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.800s">28</text>
+  <text x="173" y="300" text-anchor="middle" font-size="12.5" font-weight="700" fill="#A98F8B">PRs</text>
+  <rect x="251" y="260" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="251" y="242" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="251" y="224" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="251" y="206" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="251" y="188" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="251" y="170" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="251" y="152" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="251" y="134" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="251" y="116" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="251" y="98" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect class="drop-block reduced-show" x="251" y="260" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.470s"/>
+  <rect class="drop-block reduced-show" x="251" y="242" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.535s"/>
+  <rect class="drop-block reduced-show" x="251" y="224" width="64" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.600s"/>
+  <rect class="drop-block reduced-show" x="251" y="206" width="64" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.665s"/>
+  <rect class="drop-block reduced-show" x="251" y="188" width="64" height="14" rx="3.5" fill="#FF5A5E" style="animation-delay:0.730s"/>
+  <text class="anim-fade" x="283" y="178" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:0.895s">14</text>
+  <text x="283" y="300" text-anchor="middle" font-size="12.5" font-weight="700" fill="#A98F8B">Issues</text>
+  <rect x="361" y="260" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="361" y="242" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="361" y="224" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="361" y="206" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="361" y="188" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="361" y="170" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="361" y="152" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="361" y="134" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="361" y="116" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="361" y="98" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect class="drop-block reduced-show" x="361" y="260" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.630s"/>
+  <rect class="drop-block reduced-show" x="361" y="242" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.695s"/>
+  <rect class="drop-block reduced-show" x="361" y="224" width="64" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.760s"/>
+  <rect class="drop-block reduced-show" x="361" y="206" width="64" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.825s"/>
+  <rect class="drop-block reduced-show" x="361" y="188" width="64" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.890s"/>
+  <rect class="drop-block reduced-show" x="361" y="170" width="64" height="14" rx="3.5" fill="#FF5A5E" style="animation-delay:0.955s"/>
+  <text class="anim-fade" x="393" y="160" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:1.120s">36</text>
+  <text x="393" y="300" text-anchor="middle" font-size="12.5" font-weight="700" fill="#A98F8B">Stars</text>
+  <rect x="471" y="260" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="471" y="242" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="471" y="224" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="471" y="206" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="471" y="188" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="471" y="170" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="471" y="152" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="471" y="134" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="471" y="116" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect x="471" y="98" width="64" height="14" rx="3.5" fill="#24100F" fill-opacity="0.42"/>
+  <rect class="drop-block reduced-show" x="471" y="260" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.790s"/>
+  <rect class="drop-block reduced-show" x="471" y="242" width="64" height="14" rx="3.5" fill="#5A0D12" style="animation-delay:0.855s"/>
+  <rect class="drop-block reduced-show" x="471" y="224" width="64" height="14" rx="3.5" fill="#9A1218" style="animation-delay:0.920s"/>
+  <rect class="drop-block reduced-show" x="471" y="206" width="64" height="14" rx="3.5" fill="#E1141A" style="animation-delay:0.985s"/>
+  <rect class="drop-block reduced-show" x="471" y="188" width="64" height="14" rx="3.5" fill="#FF5A5E" style="animation-delay:1.050s"/>
+  <text class="anim-fade" x="503" y="178" text-anchor="middle" font-size="16" font-weight="700" fill="#FBF3EC" style="animation-delay:1.215s">18</text>
+  <text x="503" y="300" text-anchor="middle" font-size="12.5" font-weight="700" fill="#A98F8B">Repos</text>
+  
+</svg>

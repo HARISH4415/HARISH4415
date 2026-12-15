@@ -1,0 +1,19 @@
+{
+  "name": "harish4415-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Animated square-grid SVG profile cards for HARISH4415 GitHub README",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

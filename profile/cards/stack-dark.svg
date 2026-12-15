@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="370" viewBox="0 0 1280 370" role="img" aria-label="Tech stack square tiles">
+  <style>
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .anim-sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqLoop 12s ease-out infinite both;
+    }
+    @keyframes sqLoop {
+      0% { opacity: 0; transform: scale(0.25); }
+      7% { opacity: 1; transform: scale(1.06); }
+      10% { opacity: 1; transform: scale(1); }
+      84% { opacity: 1; transform: scale(1); }
+      92% { opacity: 0; transform: scale(0.35); }
+      100% { opacity: 0; transform: scale(0.25); }
+    }
+    @keyframes fadeLoop {
+      0% { opacity: 0; transform: translateY(4px); }
+      10% { opacity: 1; transform: translateY(0); }
+      84% { opacity: 1; transform: translateY(0); }
+      92% { opacity: 0; transform: translateY(3px); }
+      100% { opacity: 0; transform: translateY(4px); }
+    }
+    .anim-fade {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: fadeLoop 12s ease-out infinite both;
+    }
+    
+    .flip-tile {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: flipTile 12s ease-out infinite both;
+    }
+    @keyframes flipTile {
+      0% { opacity: 0; transform: scaleX(0.05) scaleY(0.92); }
+      7% { opacity: 1; transform: scaleX(1.04) scaleY(1); }
+      10% { opacity: 1; transform: scaleX(1) scaleY(1); }
+      84% { opacity: 1; transform: scaleX(1) scaleY(1); }
+      92% { opacity: 0; transform: scaleX(0.05) scaleY(0.92); }
+      100% { opacity: 0; transform: scaleX(0.05) scaleY(0.92); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .anim-sq, .anim-fade {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .reduced-hide {
+        opacity: 0 !important;
+      }
+      .reduced-show {
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="1278" height="368" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+  
+  <rect x="41" y="28" width="12" height="12" rx="3" fill="#E1141A"/>
+  <text x="61" y="39" font-size="14" font-weight="700" fill="#FBF3EC">TECH STACK</text>
+  <text x="1239" y="39" text-anchor="end" font-size="12.5" font-weight="400" fill="#A98F8B">16 tools in rotation</text>
+  
+    <g class="flip-tile reduced-show" style="animation-delay:0.100s">
+      <rect x="41" y="76" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="51" y="86" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(81, 98) scale(1.6667)"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#FF5A5E"/></g>
+      <text x="101" y="170" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">Python</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:0.185s">
+      <rect x="195" y="76" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="205" y="86" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(235, 98) scale(1.6667)"><path d="M11.915 0 11.7.215C9.515 2.4 7.47 6.39 6.046 10.483c-1.064 1.024-3.633 2.81-3.711 3.551-.093.87 1.746 2.611 1.55 3.235-.198.625-1.304 1.408-1.014 1.939.1.188.823.011 1.277-.491a13.389 13.389 0 0 0-.017 2.14c.076.906.27 1.668.643 2.232.372.563.956.911 1.667.911.397 0 .727-.114 1.024-.264.298-.149.571-.33.91-.5.68-.34 1.634-.666 3.53-.604 1.903.062 2.872.39 3.559.704.687.314 1.15.664 1.925.664.767 0 1.395-.336 1.807-.9.412-.563.631-1.33.72-2.24.06-.623.055-1.32 0-2.066.454.45 1.117.604 1.213.424.29-.53-.816-1.314-1.013-1.937-.198-.624 1.642-2.366 1.549-3.236-.08-.748-2.707-2.568-3.748-3.586C16.428 6.374 14.308 2.394 12.13.215zm.175 6.038a2.95 2.95 0 0 1 2.943 2.942 2.95 2.95 0 0 1-2.943 2.943A2.95 2.95 0 0 1 9.148 8.98a2.95 2.95 0 0 1 2.942-2.942zM8.685 7.983a3.515 3.515 0 0 0-.145.997c0 1.951 1.6 3.55 3.55 3.55 1.95 0 3.55-1.598 3.55-3.55 0-.329-.046-.648-.132-.951.334.095.64.208.915.336a42.699 42.699 0 0 1 2.042 5.829c.678 2.545 1.01 4.92.846 6.607-.082.844-.29 1.51-.606 1.94-.315.431-.713.651-1.315.651-.593 0-.932-.27-1.673-.61-.741-.338-1.825-.694-3.792-.758-1.974-.064-3.073.293-3.821.669-.375.188-.659.373-.911.5s-.466.2-.752.2c-.53 0-.876-.209-1.16-.64-.285-.43-.474-1.101-.545-1.948-.141-1.693.176-4.069.823-6.614a43.155 43.155 0 0 1 1.934-5.783c.348-.167.749-.31 1.192-.425zm-3.382 4.362a.216.216 0 0 1 .13.031c-.166.56-.323 1.116-.463 1.665a33.849 33.849 0 0 0-.547 2.555 3.9 3.9 0 0 0-.2-.39c-.58-1.012-.914-1.642-1.16-2.08.315-.24 1.679-1.755 2.24-1.781zm13.394.01c.562.027 1.926 1.543 2.24 1.783-.246.438-.58 1.068-1.16 2.08a4.428 4.428 0 0 0-.163.309 32.354 32.354 0 0 0-.562-2.49 40.579 40.579 0 0 0-.482-1.652.216.216 0 0 1 .127-.03z" fill="#FF5A5E"/></g>
+      <text x="255" y="170" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">Java</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:0.270s">
+      <rect x="349" y="76" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="359" y="86" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(389, 98) scale(1.6667)"><path d="M4.105 4.105S9.158 1.58 11.684.316a3.079 3.079 0 0 1 1.481-.315c.766.047 1.677.788 1.677.788L24 9.948v9.789h-4.263V24H9.789l-9-9C.303 14.5 0 13.795 0 13.105c0-.319.18-.818.316-1.105l3.789-7.895zm.679.679v11.787c.002.543.021 1.024.498 1.508L10.204 23h8.533v-4.263L4.784 4.784zm12.055-.678c-.899-.896-1.809-1.78-2.74-2.643-.302-.267-.567-.468-1.07-.462-.37.014-.87.195-.87.195L6.341 4.105l10.498.001z" fill="#FF5A5E"/></g>
+      <text x="409" y="170" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">Dart</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:0.355s">
+      <rect x="503" y="76" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="513" y="86" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(543, 98) scale(1.6667)"><path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.357zm.014 11.072L7.857 17.53l6.47 6.47H21.7l-6.46-6.468 6.46-6.46h-7.37z" fill="#FF5A5E"/></g>
+      <text x="563" y="170" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">Flutter</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:0.440s">
+      <rect x="657" y="76" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="667" y="86" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(697, 98) scale(1.6667)"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" fill="#FF5A5E"/></g>
+      <text x="717" y="170" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">JavaScript</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:0.525s">
+      <rect x="811" y="76" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="821" y="86" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(851, 98) scale(1.6667)"><path d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z" fill="#FF5A5E"/></g>
+      <text x="871" y="170" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">Vue.js</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:0.610s">
+      <rect x="965" y="76" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="975" y="86" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(1005, 98) scale(1.6667)"><path d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896" fill="#FF5A5E"/></g>
+      <text x="1025" y="170" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">FastAPI</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:0.695s">
+      <rect x="1119" y="76" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="1129" y="86" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(1159, 98) scale(1.6667)"><path d="M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z" fill="#FF5A5E"/></g>
+      <text x="1179" y="170" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">Supabase</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:0.780s">
+      <rect x="41" y="216" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="51" y="226" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(81, 238) scale(1.6667)"><path d="M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z" fill="#FF5A5E"/></g>
+      <text x="101" y="310" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">PostgreSQL</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:0.865s">
+      <rect x="195" y="216" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="205" y="226" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(235, 238) scale(1.6667)"><path d="M1.292 5.856L11.54 0v24l-4.095-2.378V7.603l-6.168 3.564.015-5.31zm21.43 5.311l-.014-5.31L12.46 0v24l4.095-2.378V14.87l3.092 1.788-.018-4.618-3.074-1.756V7.603l6.168 3.564z" fill="#FF5A5E"/></g>
+      <text x="255" y="310" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">TensorFlow</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:0.950s">
+      <rect x="349" y="216" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="359" y="226" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(389, 238) scale(1.6667)"><path d="M15.601 5.53c-1.91.035-3.981.91-5.63 2.56-2.93 2.93-2.083 8.53-1.088 9.525.805.804 6.595 1.843 9.526-1.088a9.74 9.74 0 0 0 .584-.643c.043-.292.205-.66.489-1.106a1.848 1.848 0 0 1-.537.176c-.144.265-.37.55-.676.855-.354.335-.607.554-.76.656a.795.795 0 0 1-.437.152c-.35 0-.514-.308-.494-.924-.22.316-.425.549-.612.7a.914.914 0 0 1-.578.224c-.194 0-.36-.09-.496-.273a1.03 1.03 0 0 1-.193-.507 4.016 4.016 0 0 1-.726.583c-.224.132-.47.197-.74.197-.3 0-.543-.096-.727-.288a.978.978 0 0 1-.257-.524v.004c-.3.276-.564.48-.79.611a1.295 1.295 0 0 1-.649.197.693.693 0 0 1-.571-.275c-.145-.183-.218-.43-.218-.739 0-.464.101-1.02.302-1.67.201-.65.445-1.25.733-1.797l.842-.312a.21.21 0 0 1 .06-.013c.063 0 .116.047.157.14.04.095.061.221.061.38 0 .451-.104.888-.312 1.31-.207.422-.532.873-.974 1.352-.018.23-.027.388-.027.474 0 .193.036.345.106.458.071.113.165.169.282.169a.71.71 0 0 0 .382-.13c.132-.084.333-.26.602-.523.028-.418.187-.798.482-1.142.324-.38.685-.569 1.08-.569.206 0 .37.054.494.16a.524.524 0 0 1 .186.417c0 .458-.486.829-1.459 1.114.088.43.32.646.693.646a.807.807 0 0 0 .417-.117c.129-.076.321-.243.575-.497.032-.252.118-.495.259-.728.182-.3.416-.544.701-.73.285-.185.537-.278.756-.278.276 0 .47.127.58.381l.677-.374h.186l-.292.971c-.15.488-.226.823-.226 1.004 0 .19.067.285.202.285.086 0 .181-.045.285-.137.104-.092.25-.232.437-.42v.001c.143-.155.274-.32.392-.494-.19-.084-.285-.21-.285-.375 0-.17.058-.352.174-.545.116-.194.275-.29.479-.29.172 0 .258.088.258.265 0 .139-.05.338-.149.596.367-.04.687-.32.961-.842l.228-.01c1.059-2.438.828-5.075-.83-6.732-1.019-1.02-2.408-1.5-3.895-1.471zm4.725 8.203a8.938 8.938 0 0 1-1.333 2.151 1.09 1.09 0 0 0-.012.147c0 .168.047.309.14.423.092.113.206.17.34.17.296 0 .714-.264 1.254-.787-.001.04-.003.08-.003.121 0 .146.012.368.036.666l.733-.172c0-.2.003-.357.01-.474.01-.157.033-.33.066-.517.02-.11.07-.216.152-.315l.186-.216a5.276 5.276 0 0 1 .378-.397c.062-.055.116-.099.162-.13a.26.26 0 0 1 .123-.046c.055 0 .083.035.083.106 0 .07-.052.236-.156.497-.194.486-.292.848-.292 1.084 0 .175.046.314.136.418a.45.45 0 0 0 .358.155c.365 0 .803-.269 1.313-.808v-.381c-.361.426-.623.64-.784.64-.109 0-.163-.067-.163-.2 0-.1.065-.316.195-.65.19-.486.285-.836.285-1.048a.464.464 0 0 0-.112-.319.36.36 0 0 0-.282-.127c-.165 0-.354.077-.567.233-.213.156-.5.436-.863.84.053-.262.165-.622.335-1.08l-.809.156a6.54 6.54 0 0 0-.399 1.074c-.04.156-.07.316-.092.48a7.447 7.447 0 0 1-.49.45.38.38 0 0 1-.229.08.208.208 0 0 1-.174-.082.352.352 0 0 1-.064-.222c0-.1.019-.214.056-.343.038-.13.12-.373.249-.731l.308-.849zm-17.21-2.927c-.863-.016-1.67.263-2.261.854-1.352 1.352-1.07 3.827.631 5.527 1.7 1.701 4.95 1.21 5.527.632.467-.466 1.07-3.827-.631-5.527-.957-.957-2.158-1.465-3.267-1.486zm12.285.358h.166v.21H15.4zm.427 0h.166v.865l.46-.455h.195l-.364.362.428.684h-.198l-.357-.575-.164.166v.41h-.166zm1.016 0h.166v.21h-.166zm.481.122h.166v.288h.172v.135h-.172v.717c0 .037.006.062.02.075.012.013.037.02.074.02a.23.23 0 0 0 .078-.01v.141a.802.802 0 0 1-.136.014.23.23 0 0 1-.15-.043.15.15 0 0 1-.052-.123v-.79h-.141v-.136h.141zm-3.562.258c.081 0 .15.012.207.038.057.024.1.061.13.11s.045.106.045.173h-.176c-.006-.111-.075-.167-.208-.167a.285.285 0 0 0-.164.041.134.134 0 0 0-.06.117c0 .035.015.065.045.088.03.024.08.044.15.06l.16.039a.47.47 0 0 1 .224.105c.047.046.07.108.07.186a.3.3 0 0 1-.052.175.327.327 0 0 1-.152.116.585.585 0 0 1-.226.041c-.136 0-.24-.03-.309-.088-.069-.059-.105-.149-.109-.269h.176c.004.037.01.065.017.084a.166.166 0 0 0 .034.054c.044.043.112.065.204.065a.31.31 0 0 0 .177-.045.139.139 0 0 0 .067-.119.116.116 0 0 0-.038-.09.287.287 0 0 0-.124-.055l-.156-.038a1.248 1.248 0 0 1-.159-.05.359.359 0 0 1-.098-.061.22.22 0 0 1-.058-.083.32.32 0 0 1-.016-.108c0-.096.036-.174.109-.232a.45.45 0 0 1 .29-.087zm1.035 0a.46.46 0 0 1 .202.043.351.351 0 0 1 .187.212.577.577 0 0 1 .023.126h-.168a.256.256 0 0 0-.078-.168.242.242 0 0 0-.17-.06.248.248 0 0 0-.155.05.306.306 0 0 0-.1.144.662.662 0 0 0-.034.224.58.58 0 0 0 .035.214.299.299 0 0 0 .101.135.261.261 0 0 0 .157.048c.142 0 .227-.084.256-.252h.167a.519.519 0 0 1-.065.22.35.35 0 0 1-.146.138.464.464 0 0 1-.216.048.448.448 0 0 1-.246-.066.441.441 0 0 1-.161-.192.703.703 0 0 1-.057-.293c0-.085.01-.163.032-.233a.522.522 0 0 1 .095-.182.403.403 0 0 1 .15-.117.453.453 0 0 1 .191-.04zm.603.03h.166v1.046H15.4zm1.443 0h.166v1.046h-.166zm-5.05.618c-.08 0-.2.204-.356.611-.155.407-.308.977-.459 1.71.281-.312.509-.662.683-1.05.175-.387.262-.72.262-.999a.455.455 0 0 0-.036-.197c-.025-.05-.056-.075-.093-.075zm4.662 1.797c-.221 0-.431.188-.629.563-.197.376-.296.722-.296 1.038 0 .12.029.216.088.29a.273.273 0 0 0 .223.111c.221 0 .43-.188.625-.565.196-.377.294-.725.294-1.043a.457.457 0 0 0-.083-.29.269.269 0 0 0-.222-.104zm-2.848.007c-.146 0-.285.11-.417.333-.133.222-.2.51-.2.866.566-.159.849-.452.849-.881 0-.212-.077-.318-.232-.318Z" fill="#FF5A5E"/></g>
+      <text x="409" y="310" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">scikit-learn</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:1.035s">
+      <rect x="503" y="216" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="513" y="226" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(543, 238) scale(1.6667)"><path d="M16.922 0h2.623v18.104h-2.623zm-4.126 12.94h2.623v2.57h-2.623zm0-7.037h2.623v5.446h-2.623zm0 11.197h2.623v5.446h-2.623zM4.456 5.896h2.622V24H4.455zm4.213 2.559h2.623v2.57H8.67zm0 4.151h2.623v5.447H8.67zm0-11.187h2.623v5.446H8.67Z" fill="#FF5A5E"/></g>
+      <text x="563" y="310" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">Pandas</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:1.120s">
+      <rect x="657" y="216" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="667" y="226" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(697, 238) scale(1.6667)"><path d="M10.315 4.876L6.3048 2.8517l-4.401 2.1965 4.1186 2.0683zm1.8381.9277l4.2045 2.1223-4.3622 2.1906-4.125-2.0718zm5.6153-2.9213l4.3193 2.1658-3.863 1.9402-4.2131-2.1252zm-1.859-.9329L12.021 0 8.1742 1.9193l4.0068 2.0208zm-3.0401 16.7443V24l4.7107-2.3507-.0053-5.3085zm4.7037-4.2057l-.0052-5.2528-4.6985 2.3356v5.2546zm5.6553-.9845v5.327l-4.0178 2.0052-.0029-5.3028zm0-1.8626V6.4214l-4.0253 2.001.0034 5.2633zM11.2062 11.571L8.0333 9.9756v6.895s-3.8804-8.2564-4.2399-8.998c-.0463-.0957-.2371-.2007-.2858-.2262C2.8118 7.2812.773 6.2485.773 6.2485V18.43l2.8204 1.5076v-6.3674s3.8392 7.3775 3.878 7.458c.0389.0807.4245.8582.8362 1.1314.5485.363 2.8992 1.7766 2.8992 1.7766z" fill="#FF5A5E"/></g>
+      <text x="717" y="310" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">NumPy</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:1.205s">
+      <rect x="811" y="216" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="821" y="226" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(851, 238) scale(1.6667)"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" fill="#FF5A5E"/></g>
+      <text x="871" y="310" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">HTML5</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:1.290s">
+      <rect x="965" y="216" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="975" y="226" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(1005, 238) scale(1.6667)"><path d="M0 0v20.16A3.84 3.84 0 0 0 3.84 24h16.32A3.84 3.84 0 0 0 24 20.16V3.84A3.84 3.84 0 0 0 20.16 0Zm14.256 13.08c1.56 0 2.28 1.08 2.304 2.64h-1.608c.024-.288-.048-.6-.144-.84-.096-.192-.288-.264-.552-.264-.456 0-.696.264-.696.84-.024.576.288.888.768 1.08.72.288 1.608.744 1.92 1.296q.432.648.432 1.656c0 1.608-.912 2.592-2.496 2.592-1.656 0-2.4-1.032-2.424-2.688h1.68c0 .792.264 1.176.792 1.176.264 0 .456-.072.552-.24.192-.312.24-1.176-.048-1.512-.312-.408-.912-.6-1.32-.816q-.828-.396-1.224-.936c-.24-.36-.36-.888-.36-1.536 0-1.44.936-2.472 2.424-2.448m5.4 0c1.584 0 2.304 1.08 2.328 2.64h-1.608c0-.288-.048-.6-.168-.84-.096-.192-.264-.264-.528-.264-.48 0-.72.264-.72.84s.288.888.792 1.08c.696.288 1.608.744 1.92 1.296.264.432.408.984.408 1.656.024 1.608-.888 2.592-2.472 2.592-1.68 0-2.424-1.056-2.448-2.688h1.68c0 .744.264 1.176.792 1.176.264 0 .456-.072.552-.24.216-.312.264-1.176-.048-1.512-.288-.408-.888-.6-1.32-.816-.552-.264-.96-.576-1.2-.936s-.36-.888-.36-1.536c-.024-1.44.912-2.472 2.4-2.448m-11.031.018c.711-.006 1.419.198 1.839.63.432.432.672 1.128.648 1.992H9.336c.024-.456-.096-.792-.432-.96-.312-.144-.768-.048-.888.24-.12.264-.192.576-.168.864v3.504c0 .744.264 1.128.768 1.128a.65.65 0 0 0 .552-.264c.168-.24.192-.552.168-.84h1.776c.096 1.632-.984 2.712-2.568 2.688-1.536 0-2.496-.864-2.472-2.472v-4.032c0-.816.24-1.44.696-1.848.432-.408 1.146-.624 1.857-.63" fill="#FF5A5E"/></g>
+      <text x="1025" y="310" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">CSS3</text>
+    </g>
+
+    <g class="flip-tile reduced-show" style="animation-delay:1.375s">
+      <rect x="1119" y="216" width="120" height="120" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+      <rect x="1129" y="226" width="6" height="6" rx="1.5" fill="#9A1218"/>
+      <g transform="translate(1159, 238) scale(1.6667)"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#FF5A5E"/></g>
+      <text x="1179" y="310" text-anchor="middle" font-size="12.5" font-weight="700" fill="#FBF3EC">Git</text>
+    </g>
+  
+</svg>

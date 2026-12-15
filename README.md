@@ -1,131 +1,23 @@
-# 🚀 Hi there, I'm **HARISH** 👋
-
-<div align="center">
-  
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+Student;Flutter+Developer;Full+Stack+Developer;Problem+Solver;Tech+Enthusiast" alt="Typing SVG" />
-</a>
-
-</div>
-
----
-
-## 🎯 **About Me**
-
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-
-🎓 **21 years old** | B.Tech in **Artificial Intelligence & Data Science** (Class of 2027)  
-💻 Passionate about **Web Development**, **App Development**, and **Problem Solving** 🌟 Currently exploring the fascinating world of **AI/ML** and **Full Stack Development** 🚀 Always eager to learn new technologies and take on exciting challenges  
-📈 Building projects that make a difference  
-
-<br clear="both" />
-
----
-
-## 🛠️ **Tech Arsenal**
-
-### **Languages & Frameworks**
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-light.svg" alt="HARISH — AI &amp; Data Science student building Flutter apps and full-stack software" width="100%"></picture>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" alt="About HARISH as git log commit history" width="100%"></picture>
 
-### **AI/ML & Data Science**
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-light.svg" alt="HARISH&apos;s tech stack" width="100%"></picture>
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" alt="HARISH4415 GitHub stats" width="49%"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" alt="HARISH4415 top languages" width="49%"></picture>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" alt="HARISH4415 contribution graph and streak" width="100%"></picture>
 
-### **Tools & Platforms**
-<div align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg"><img src="profile/cards/projects-heading-light.svg" alt="Featured Projects" width="100%"></picture>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+<a href="https://github.com/HARISH4415/CIDAN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-cidan-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-cidan-light.svg"><img src="profile/cards/project-cidan-light.svg" alt="CIDAN — AI-powered banking compliance intelligence platform using RAG, Python and FastAPI." width="49%"></picture></a> <a href="https://github.com/HARISH4415/Arivu"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-arivu-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-arivu-light.svg"><img src="profile/cards/project-arivu-light.svg" alt="Arivu — Flutter-based rural education platform using Supabase and Hive." width="49%"></picture></a>
 
-</div>
+<a href="https://github.com/HARISH4415/CareEquity"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-careequity-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-careequity-light.svg"><img src="profile/cards/project-careequity-light.svg" alt="CareEquity — Healthcare accessibility platform using Vue.js, PostgreSQL and MapLibre." width="49%"></picture></a> <a href="https://github.com/HARISH4415/Park_IT"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-park-it-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-park-it-light.svg"><img src="profile/cards/project-park-it-light.svg" alt="Park_IT — Smart parking application with real-time availability, booking and Supabase integration." width="49%"></picture></a>
 
----
+<a href="https://github.com/HARISH4415"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img src="profile/cards/link-github-light.svg" alt="GitHub (@HARISH4415)" width="23%"></picture></a> <a href="https://www.linkedin.com/in/harishr2005/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg"><img src="profile/cards/link-linkedin-light.svg" alt="LinkedIn (harishr2005)" width="23%"></picture></a> <a href="mailto:harishramanan4415@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg"><img src="profile/cards/link-email-light.svg" alt="Email (harishramanan4415@gmail.com)" width="23%"></picture></a>
 
-### 🔥 **Current Focus**
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="300">
-        <h3>🎯 What I'm Working On</h3>
-        <p>• Building Mobile Application</p>
-        <p>• Building Websites</p>
-        <p>• Contributing to open source projects</p>
-      </td>
-      <td align="center" width="50%">
-        <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Coding GIF" width="300">
-        <h3>📚 Currently Learning</h3>
-        <p>• Java DSA Concept</p>
-        <p>• Full Stack Development</p>
-        <p>• Machine Learning</p>
-      </td>
-    </tr>
-  </table>
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-light.svg" alt="git push origin main — Everything up-to-date" width="100%"></picture>
 
-
----
-
-## 🌐 **Let's Connect**
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harishr2005/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harishramanan4415@gmail.com)
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=HARISH4415&theme=tokyo-night&hide_border=true"/>
-
-</div>
----
-
-## 💭 **Random Dev Quote**
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-</div>
-
----
-
-<div align="center">
-
-### 👀 **Profile Views**
-![Profile Views](https://komarev.com/ghpvc/?username=HARISH4415&label=PROFILE+VIEWS&color=brightgreen&style=for-the-badge)
-
-### 💫 **Thanks for visiting!**
-*⭐ Star some repositories if you find them interesting!*
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer Wave" />
 </div>

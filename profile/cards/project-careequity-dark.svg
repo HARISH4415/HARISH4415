@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="210" viewBox="0 0 630 210" role="img" aria-label="Project CareEquity: Healthcare accessibility platform using Vue.js, PostgreSQL and MapLibre.">
+  <style>
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .anim-sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqLoop 12s ease-out infinite both;
+    }
+    @keyframes sqLoop {
+      0% { opacity: 0; transform: scale(0.25); }
+      7% { opacity: 1; transform: scale(1.06); }
+      10% { opacity: 1; transform: scale(1); }
+      84% { opacity: 1; transform: scale(1); }
+      92% { opacity: 0; transform: scale(0.35); }
+      100% { opacity: 0; transform: scale(0.25); }
+    }
+    @keyframes fadeLoop {
+      0% { opacity: 0; transform: translateY(4px); }
+      10% { opacity: 1; transform: translateY(0); }
+      84% { opacity: 1; transform: translateY(0); }
+      92% { opacity: 0; transform: translateY(3px); }
+      100% { opacity: 0; transform: translateY(4px); }
+    }
+    .anim-fade {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: fadeLoop 12s ease-out infinite both;
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .anim-sq, .anim-fade {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .reduced-hide {
+        opacity: 0 !important;
+      }
+      .reduced-show {
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="628" height="208" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+  
+  <rect class="anim-sq" x="28" y="28" width="7" height="7" rx="1.8" fill="#9A1218" style="animation-delay:0.24s"/><rect class="anim-sq" x="37" y="28" width="7" height="7" rx="1.8" fill="#FF5A5E" style="animation-delay:0.30s"/><rect class="anim-sq" x="28" y="37" width="7" height="7" rx="1.8" fill="#E1141A" style="animation-delay:0.36s"/><rect class="anim-sq" x="37" y="37" width="7" height="7" rx="1.8" fill="#5A0D12" style="animation-delay:0.42s"/>
+  <text class="anim-fade" x="56" y="42" font-size="18" font-weight="700" fill="#FBF3EC" style="animation-delay:0.39s">CareEquity</text>
+  <g class="anim-fade" style="animation-delay:0.44s">
+    <rect x="542.5" y="25" width="59.5" height="24" rx="6" fill="#24100F"/>
+    <rect x="551.5" y="32" width="10" height="10" rx="2.5" fill="#E1141A"/>
+    <text x="567.5" y="41" font-size="12" font-weight="700" fill="#FBF3EC">Vue</text>
+  </g>
+  <text class="anim-fade" x="28" y="88" font-size="13.5" font-weight="400" fill="#A98F8B" style="animation-delay:0.49s">Healthcare accessibility platform using Vue.js,</text>
+  <text class="anim-fade" x="28" y="110" font-size="13.5" font-weight="400" fill="#A98F8B" style="animation-delay:0.57s">PostgreSQL and MapLibre.</text>
+  <g class="anim-fade" style="animation-delay:0.69s"><rect x="28" y="156" width="71.19999999999999" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><text x="63.599999999999994" y="173" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FBF3EC">Vue.js</text></g>
+  <g class="anim-fade" style="animation-delay:0.77s"><rect x="109.19999999999999" y="156" width="104" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><text x="161.2" y="173" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FBF3EC">PostgreSQL</text></g>
+  <g class="anim-fade" style="animation-delay:0.85s"><rect x="223.2" y="156" width="87.6" height="26" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/><text x="267" y="173" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FBF3EC">MapLibre</text></g>
+  <text class="anim-fade" x="602" y="174" text-anchor="end" font-size="15" font-weight="700" fill="#E1141A" style="animation-delay:0.84s">↗</text>
+  
+</svg>

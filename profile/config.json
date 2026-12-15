@@ -1,0 +1,109 @@
+{
+  "username": "HARISH4415",
+  "name": "HARISH",
+  "photo": "profile/Harish-gpt3.png",
+  "role": "AI & Data Science student building Flutter apps and full-stack software",
+  "location": "Puducherry, India",
+  "about": [
+    {
+      "message": "feat(mobile): build offline-first Flutter apps with Supabase sync",
+      "date": "today"
+    },
+    {
+      "message": "chore(dsa): master Java data structures and core algorithms",
+      "date": "this week"
+    },
+    {
+      "message": "feat(ai): ship RAG and ML pipelines for real-world software",
+      "date": "last month"
+    },
+    {
+      "message": "init: begin B.Tech in AI & Data Science and full-stack dev",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "Java",
+    "Dart",
+    "Flutter",
+    "JavaScript",
+    "Vue.js",
+    "FastAPI",
+    "Supabase",
+    "PostgreSQL",
+    "TensorFlow",
+    "scikit-learn",
+    "Pandas",
+    "NumPy",
+    "HTML5",
+    "CSS3",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "CIDAN",
+      "url": "https://github.com/HARISH4415/CIDAN",
+      "description": "AI-powered banking compliance intelligence platform using RAG, Python and FastAPI.",
+      "language": "Python",
+      "tags": ["RAG", "FastAPI", "AI"]
+    },
+    {
+      "name": "Arivu",
+      "url": "https://github.com/HARISH4415/Arivu",
+      "description": "Flutter-based rural education platform using Supabase and Hive.",
+      "language": "Dart",
+      "tags": ["Flutter", "Supabase", "Hive"]
+    },
+    {
+      "name": "CareEquity",
+      "url": "https://github.com/HARISH4415/CareEquity",
+      "description": "Healthcare accessibility platform using Vue.js, PostgreSQL and MapLibre.",
+      "language": "Vue",
+      "tags": ["Vue.js", "PostgreSQL", "MapLibre"]
+    },
+    {
+      "name": "Park_IT",
+      "url": "https://github.com/HARISH4415/Park_IT",
+      "description": "Smart parking application with real-time availability, booking and Supabase integration.",
+      "language": "Dart",
+      "tags": ["Flutter", "Supabase", "Booking"]
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "label": "@HARISH4415",
+      "url": "https://github.com/HARISH4415",
+      "icon": "github"
+    },
+    {
+      "name": "LinkedIn",
+      "label": "harishr2005",
+      "url": "https://www.linkedin.com/in/harishr2005/",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Email",
+      "label": "harishramanan4415@gmail.com",
+      "url": "mailto:harishramanan4415@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

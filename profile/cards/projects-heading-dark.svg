@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="68" viewBox="0 0 1280 68" role="img" aria-label="Featured Projects section heading">
+  <style>
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .anim-sq {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: sqLoop 12s ease-out infinite both;
+    }
+    @keyframes sqLoop {
+      0% { opacity: 0; transform: scale(0.25); }
+      7% { opacity: 1; transform: scale(1.06); }
+      10% { opacity: 1; transform: scale(1); }
+      84% { opacity: 1; transform: scale(1); }
+      92% { opacity: 0; transform: scale(0.35); }
+      100% { opacity: 0; transform: scale(0.25); }
+    }
+    @keyframes fadeLoop {
+      0% { opacity: 0; transform: translateY(4px); }
+      10% { opacity: 1; transform: translateY(0); }
+      84% { opacity: 1; transform: translateY(0); }
+      92% { opacity: 0; transform: translateY(3px); }
+      100% { opacity: 0; transform: translateY(4px); }
+    }
+    .anim-fade {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: fadeLoop 12s ease-out infinite both;
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .anim-sq, .anim-fade {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .reduced-hide {
+        opacity: 0 !important;
+      }
+      .reduced-show {
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+  <rect x="1" y="1" width="1278" height="66" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+  
+  <rect class="anim-sq" x="36" y="28" width="12" height="12" rx="3" fill="#5A0D12" style="animation-delay:0.00s"/><rect class="anim-sq" x="52" y="28" width="12" height="12" rx="3" fill="#9A1218" style="animation-delay:0.10s"/><rect class="anim-sq" x="68" y="28" width="12" height="12" rx="3" fill="#E1141A" style="animation-delay:0.20s"/><rect class="anim-sq" x="84" y="28" width="12" height="12" rx="3" fill="#FF5A5E" style="animation-delay:0.30s"/>
+  <text class="anim-fade" x="110" y="39" font-size="15" font-weight="700" fill="#FBF3EC" style="animation-delay:0.25s">FEATURED PROJECTS</text>
+  <text class="anim-fade" x="1244" y="39" text-anchor="end" font-size="12.5" font-weight="400" fill="#A98F8B" style="animation-delay:0.4s">4 repositories · select any card to open on GitHub</text>
+  
+</svg>
