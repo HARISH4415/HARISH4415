@@ -826,6 +826,8 @@
   <rect class="anim-sq" x="801" y="182" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.262s"/>
   <rect x="816" y="92" width="12" height="12" rx="2.5" fill="#24100F" fill-opacity="0.4"/>
   <rect class="anim-sq" x="816" y="92" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.224s"/>
+  <rect x="816" y="107" width="12" height="12" rx="2.5" fill="#24100F" fill-opacity="0.4"/>
+  <rect class="anim-sq" x="816" y="107" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:1.234s"/>
   <rect class="streak-hi reduced-show" x="485" y="136" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#FFD1D3" stroke-width="1.5" style="animation-delay:1.650s"/>
   <rect class="streak-hi reduced-show" x="485" y="151" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#FFD1D3" stroke-width="1.5" style="animation-delay:1.858s"/>
   <rect class="streak-hi reduced-show" x="485" y="166" width="14" height="14" rx="3" fill="#FF5A5E" stroke="#FFD1D3" stroke-width="1.5" style="animation-delay:2.067s"/>
@@ -838,7 +840,7 @@
       <rect x="864" y="78" width="380" height="48" rx="8" fill="#24100F" fill-opacity="0.55" stroke="#2E1A1C" stroke-width="1"/>
       <rect x="876" y="94" width="14" height="14" rx="3.5" fill="#E1141A"/>
       <text x="900" y="99" font-size="11.5" font-weight="700" fill="#A98F8B">Total Contributions</text>
-      <text x="900" y="116" font-size="11" font-weight="400" fill="#A98F8B">Dec 21, 2025 – Dec 20, 2026</text>
+      <text x="900" y="116" font-size="11" font-weight="400" fill="#A98F8B">Dec 21, 2025 – Dec 21, 2026</text>
       <text x="1230" y="109" text-anchor="end" font-size="18" font-weight="700" fill="#FBF3EC">291</text>
     </g>
   
